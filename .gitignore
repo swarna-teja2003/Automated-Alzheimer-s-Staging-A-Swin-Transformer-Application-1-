@@ -1,0 +1,106 @@
+# Root level gitignore for Healthcare Management System
+
+# Environment variables (IMPORTANT - contains sensitive data)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+Backend/.env
+Frontend/.env
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads and user-generated content
+uploads/
+Backend/uploads/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+
+# Cache directories
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache
+
+# Package manager files
+.yarn-integrity
+.pnpm-debug.log*
+
+# ML Models (large files that shouldn't be in git)
+*.pkl
+*.h5
+*.pb
+*.onnx
+*.pth
+*.pt
+*.model
+*.joblib
+*.bin
+ML-Models/*.pth
+ML-Models/*.pt
+ML-Models/*.pkl
+ML-Models/*.h5
+ML-Models/*.model
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache (for ML models)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/

@@ -1,0 +1,38 @@
+# ML Models - Large files that shouldn't be committed to git
+*.pth
+*.pt
+*.pkl
+*.h5
+*.pb
+*.onnx
+*.model
+*.joblib
+*.bin
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+
+# Training logs
+logs/
+runs/
+wandb/
+
+# Data files
+*.csv
+*.json
+data/
+datasets/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.env/
